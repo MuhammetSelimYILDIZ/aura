@@ -1,0 +1,18 @@
+{
+  "surum": "1.1",
+  "yapi": 20261223165002,
+  "enAzMac": "14.0",
+  "adres": "https://github.com/MuhammetSelimYILDIZ/aura/releases/download/v1.1/Aura-1.1.zip",
+  "boy": 59111648,
+  "sha256": "91ddcb5117a40c89df11ab33684eca5b24772905b6d2d2ab7c3d441b5665f345",
+  "notlar": [
+    "Çevrimdışı Türkiye haritası artık iniyor",
+    "Elle tıklarken imleç aşağı kaymıyor",
+    "Ses ve parlaklık için yeni el hareketi: parmak uçlarını ekrana doğrult, elini yükselt ya da alçalt",
+    "El dersi bitince ne kadarını yaptığını söylüyor",
+    "“El takibini kapat” gibi sözleri anlıyorum",
+    "Canlı haber akışı takılmadan okuyor",
+    "Ana ekranda Türkiye ve Dünya gündemi; haberler, hava ve döviz tıklanıyor"
+  ],
+  "imza": "/K6VNEb5fLIcaGkdNQCm1l8EJtsA9wjYcvB8+019HqTVej1qquOU/O5xwUhGNEpaM+WCvAAnlGpgsUsPb5ZrCQ=="
+}
